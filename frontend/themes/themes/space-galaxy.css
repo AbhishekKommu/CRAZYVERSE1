@@ -1,0 +1,5 @@
+body[data-theme="space-galaxy"] {
+  --bg1:#000010; --bg2:#1a1a4e; --accent:#9d4edd;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

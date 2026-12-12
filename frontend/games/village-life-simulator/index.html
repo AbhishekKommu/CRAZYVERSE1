@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Village Life Simulator - CRAZYVERSE</title>
+<link rel="stylesheet" href="/css/reset.css">
+<link rel="stylesheet" href="/css/variables.css">
+<link rel="stylesheet" href="/css/global.css">
+<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/navbar.css">
+<link rel="stylesheet" href="/css/buttons.css">
+<link rel="stylesheet" href="/css/cards.css">
+<link rel="stylesheet" href="/css/forms.css">
+<link rel="stylesheet" href="/css/animations.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<link rel="stylesheet" href="/css/neon-effects.css">
+<link rel="stylesheet" href="/css/backgrounds.css">
+<link rel="stylesheet" href="/css/glass-effects.css">
+<link rel="stylesheet" href="/themes/themes/neon-galaxy.css">
+<link rel="stylesheet" href="/themes/themes/cyber-city.css">
+<link rel="stylesheet" href="/themes/themes/pink-festival.css">
+<link rel="stylesheet" href="/themes/themes/tropical-party.css">
+<link rel="stylesheet" href="/themes/themes/rainbow-world.css">
+<link rel="stylesheet" href="/themes/themes/royal-ballroom.css">
+<link rel="stylesheet" href="/themes/themes/space-galaxy.css">
+<link rel="stylesheet" href="/themes/themes/tokyo-night.css">
+<link rel="stylesheet" href="/themes/themes/magic-forest.css">
+<link rel="stylesheet" href="/themes/themes/lava-arena.css">
+<link rel="stylesheet" href="/themes/themes/underwater-world.css">
+<link rel="stylesheet" href="/themes/themes/candy-land.css">
+<link rel="stylesheet" href="/themes/themes/aurora-dream.css">
+<link rel="stylesheet" href="/themes/themes/sunset-beach.css">
+<link rel="stylesheet" href="/themes/themes/crystal-palace.css">
+
+<link rel="stylesheet" href="/css/game-ui.css">
+</head><body>
+<div id="navbar"></div>
+<div class="container gwrap"><h1 class="neon">🏘️ Village Life</h1>
+<div class="row"><div class="stat">Day<b id="day">1</b></div><div class="stat">Villagers<b id="pop">4</b></div><div class="stat">🌾 Food<b id="food">0</b></div><div class="stat">🪵 Wood<b id="wood">0</b></div><div class="stat">🪙 Gold<b id="gold">0</b></div></div>
+<div class="card glass" style="margin:1rem 0"><div class="big" id="town"></div></div>
+<h3>Assign villagers (idle: <span id="idle">0</span>)</h3>
+<div class="row"><div class="stat">🧑‍🌾 Farmers<br><b id="nf">0</b><button class="btn" data-w="f" data-d="1" style="padding:.2rem .8rem">+</button> <button class="btn" data-w="f" data-d="-1" style="padding:.2rem .8rem">-</button></div><div class="stat">🪓 Woodcutters<br><b id="nw">0</b><button class="btn" data-w="w" data-d="1" style="padding:.2rem .8rem">+</button> <button class="btn" data-w="w" data-d="-1" style="padding:.2rem .8rem">-</button></div><div class="stat">⛏️ Miners<br><b id="nm">0</b><button class="btn" data-w="m" data-d="1" style="padding:.2rem .8rem">+</button> <button class="btn" data-w="m" data-d="-1" style="padding:.2rem .8rem">-</button></div></div>
+<div class="row"><button class="btn" id="build">🏠 Build house (15 wood, 5 gold)</button><button class="btn" id="pause">Pause</button><button class="btn" id="speed">Speed x1</button><button class="btn" id="finish">Finish &amp; save</button></div>
+<div class="card glass log" id="log"></div><p class="msg" id="result"></p><button class="btn" id="again" style="display:none">Play again</button>
+<p class="hint">Farmers make 3 food, woodcutters 3 wood, miners 2 gold per day. Every villager eats 1 food a day. Houses give room for new villagers. Reach 20 villagers to win!</p></div>
+<script src="/themes/theme-config.js"></script>
+<script src="/themes/particle-manager.js"></script>
+<script src="/themes/background-manager.js"></script>
+<script src="/themes/theme-manager.js"></script>
+<script src="/themes/theme-selector.js"></script>
+<script src="/js/storage.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/navigation.js"></script>
+<script src="/js/app.js"></script>
+
+<script src="/games/village-life-simulator/js/village.js"></script>
+</body></html>

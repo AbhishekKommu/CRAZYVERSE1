@@ -1,0 +1,5 @@
+body[data-theme="royal-ballroom"] {
+  --bg1:#2b0a3d; --bg2:#7a1f5c; --accent:#ffd700;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

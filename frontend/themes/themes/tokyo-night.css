@@ -1,0 +1,5 @@
+body[data-theme="tokyo-night"] {
+  --bg1:#0d0221; --bg2:#541388; --accent:#f72585;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

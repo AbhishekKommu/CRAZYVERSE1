@@ -1,0 +1,5 @@
+body[data-theme="pink-festival"] {
+  --bg1:#ff9ad5; --bg2:#ffd1ec; --accent:#ff1493;
+  --text:#1a1a2e;
+  --card:rgba(255,255,255,.55);
+}

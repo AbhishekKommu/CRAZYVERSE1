@@ -1,0 +1,5 @@
+body[data-theme="cyber-city"] {
+  --bg1:#050816; --bg2:#1b1f4b; --accent:#ff2e97;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

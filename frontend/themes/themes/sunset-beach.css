@@ -1,0 +1,5 @@
+body[data-theme="sunset-beach"] {
+  --bg1:#ff7b00; --bg2:#7209b7; --accent:#ffd60a;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

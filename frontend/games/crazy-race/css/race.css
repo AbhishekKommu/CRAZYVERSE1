@@ -1,0 +1,3 @@
+#wrap{text-align:center}
+canvas{border:3px solid var(--accent);border-radius:14px;box-shadow:0 0 30px var(--accent);max-width:100%;touch-action:none;background:#222}
+.hud{margin:.6rem 0;font-size:1.2rem}

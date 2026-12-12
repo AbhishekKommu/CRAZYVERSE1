@@ -1,0 +1,5 @@
+body[data-theme="underwater-world"] {
+  --bg1:#001d3d; --bg2:#0077b6; --accent:#90e0ef;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

@@ -1,0 +1,5 @@
+body[data-theme="aurora-dream"] {
+  --bg1:#03045e; --bg2:#2ec4b6; --accent:#e0aaff;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

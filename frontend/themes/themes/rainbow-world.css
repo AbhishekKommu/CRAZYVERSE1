@@ -1,0 +1,5 @@
+body[data-theme="rainbow-world"] {
+  --bg1:#7b2ff7; --bg2:#f107a3; --accent:#ffe600;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

@@ -1,0 +1,5 @@
+body[data-theme="tropical-party"] {
+  --bg1:#00b4a6; --bg2:#ffd166; --accent:#ef476f;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

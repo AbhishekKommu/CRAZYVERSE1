@@ -1,0 +1,5 @@
+body[data-theme="neon-galaxy"] {
+  --bg1:#0b0033; --bg2:#3a0ca3; --accent:#00f5ff;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}

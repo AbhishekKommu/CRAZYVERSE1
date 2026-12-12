@@ -1,0 +1,5 @@
+body[data-theme="crystal-palace"] {
+  --bg1:#caf0f8; --bg2:#a2d2ff; --accent:#3a0ca3;
+  --text:#1a1a2e;
+  --card:rgba(255,255,255,.55);
+}

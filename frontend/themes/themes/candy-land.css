@@ -1,0 +1,5 @@
+body[data-theme="candy-land"] {
+  --bg1:#ffafcc; --bg2:#bde0fe; --accent:#ff006e;
+  --text:#1a1a2e;
+  --card:rgba(255,255,255,.55);
+}

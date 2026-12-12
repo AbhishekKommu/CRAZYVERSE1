@@ -1,0 +1,5 @@
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);min-height:100vh;
+  background:linear-gradient(135deg,var(--bg1),var(--bg2));background-size:300% 300%;animation:bgmove 18s ease infinite}
+h1,h2{margin-bottom:.6rem}
+input,select{padding:.7rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);color:var(--text);width:100%;margin:.4rem 0}
+.theme-select{width:auto;margin:0}

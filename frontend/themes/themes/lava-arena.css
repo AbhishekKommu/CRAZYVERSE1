@@ -1,0 +1,5 @@
+body[data-theme="lava-arena"] {
+  --bg1:#2b0000; --bg2:#9d0208; --accent:#ff9f1c;
+  --text:#ffffff;
+  --card:rgba(255,255,255,.08);
+}
